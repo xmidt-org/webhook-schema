@@ -1,9 +1,12 @@
 # webhook-schema
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/webhook-schema](https://github.com/rdkcentral/webhook-schema).
+> Please open issues and pull requests there.
+
 A simple library for housing the webhook-schema and validation code. 
 
-[![Build Status](https://github.com/xmidt-org/webhook-schema/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/webhook-schema/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/webhook-schema/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/webhook-schema?branch=main)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/webhook-schema/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/webhook-schema.svg)](https://github.com/xmidt-org/webhook-schema/releases)
 [![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/webhook-schema)](https://pkg.go.dev/github.com/xmidt-org/webhook-schema)

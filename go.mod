@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/webhook-schema instead.
 module github.com/xmidt-org/webhook-schema
 
 go 1.20
