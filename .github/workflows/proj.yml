@@ -19,5 +19,5 @@ permissions:
 jobs:
   proj:
     # yamllint disable-line
-    uses: xmidt-org/shared-go/.github/workflows/proj.yml@5b512e790b0486d5e09c2f553175835afd509c4f # v4.13.22
+    uses: xmidt-org/shared-go/.github/workflows/proj.yml@d2eb1c6ec9db3aefc3898fe84280b378a871b55e # v4.13.26
     secrets: inherit
